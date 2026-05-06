@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Orthopedics Market — Whitepaper 2026</title>
+  <style>
+    :root {
+      --rust: #c0392b;
+      --rust-light: #fdecea;
+      --rust-mid: #e8a09a;
+      --gray: #6b6b6b;
+      --gray-dark: #333333;
+      --gray-light: #e0e0e0;
+      --rule: #e5e5e5;
+      --card-bg: #ffffff;
+      --ivory: #f9f9f9;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--ivory);
+      color: var(--gray-dark);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* NAV */
+    nav {
+      background: #fff;
+      border-bottom: 2px solid var(--rust);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      padding: 8px 0;
+      flex-shrink: 0;
+      margin-right: 20px;
+    }
+
+    .nav-logo img {
+      height: 38px;
+      width: auto;
+    }
+
+    .nav-divider {
+      width: 1px;
+      height: 22px;
+      background: #ddd;
+      margin-right: 16px;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      overflow-x: auto;
+      margin-left: auto;
+    }
+
+    .nav-links a {
+      font-size: .7rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gray);
+      text-decoration: none;
+      padding: 18px 14px;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: color .2s, border-color .2s;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--rust);
+      border-bottom-color: var(--rust);
+    }
+
+    /* HEADER */
+    header {
+      position: relative;
+      background: #fff;
+      border-bottom: 1px solid var(--rule);
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url('https://www.gmcclinics.com/cliniccmspanel/images/speciality/16-speciality-banner.png');
+      background-size: cover;
+      background-position: left center;
+      opacity: 0.76;
+      filter: contrast(1.22) saturate(1.32) brightness(1.03);
+      pointer-events: none;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.94) 0%,
+        rgba(255, 255, 255, 0.64) 38%,
+        rgba(255, 255, 255, 0.12) 68%,
+        rgba(255, 255, 255, 0.008) 100%
+      );
+      pointer-events: none;
+    }
+
+    .header-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 40px 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .header-title {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--gray-dark);
+      margin-bottom: 10px;
+    }
+
+    .header-title span {
+      color: var(--rust);
+    }
+
+    .header-subtitle {
+      font-size: .88rem;
+      color: var(--gray);
+      max-width: 640px;
+      margin-bottom: 22px;
+      line-height: 1.65;
+    }
+
+    .header-divider {
+      width: 75px;
+      height: 3px;
+      background: var(--rust);
+      margin-bottom: 18px;
+    }
+
+    .header-meta {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .meta-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--rust);
+      line-height: 1.1;
+    }
+
+    .meta-label {
+      font-size: .6rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-top: 2px;
+    }
+
+    .header-label {
+      font-size: .69rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--rust);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .header-badge {
+      background: var(--rust-light);
+      border: 1px solid var(--rust-mid);
+      border-radius: 4px;
+      padding: 20px 26px;
+      text-align: center;
+      min-width: 175px;
+    }
+
+    .badge-num {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--rust);
+      line-height: 1;
+    }
+
+    .badge-lbl {
+      font-size: .65rem;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-top: 4px;
+    }
+
+    .badge-sep {
+      margin: 12px 0;
+      width: 100%;
+      height: 1px;
+      background: var(--rust-mid);
+    }
+
+    /* PAGE */
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px 48px;
+    }
+
+    /* SECTION */
+    .section {
+      padding: 36px 0 24px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-label {
+      font-size: 1.5rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--rust);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-size: clamp(1rem, 2vw, 1rem);
+      font-weight: 700;
+      color: var(--gray-dark);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--rust-light);
+      line-height: 1.3;
+    }
+
+    /* OVERVIEW CARDS */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .overview-card {
+      background: var(--card-bg);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--gray-light);
+      padding: 14px 12px;
+      border-radius: 3px;
+    }
+
+    .overview-card.rust {
+      border-top-color: var(--rust);
+      background: #fbe6e6;
+    }
+
+    .overview-card.gray2 {
+      border-top-color: #999;
+      background: #ededed;
+    }
+
+    .overview-card h3 {
+      font-size: .88rem;
+      font-weight: 700;
+      color: var(--gray-dark);
+      margin-bottom: 8px;
+    }
+
+    .overview-card p {
+      font-size: .8rem;
+      color: var(--gray);
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    /* CALLOUT */
+    .callout {
+      background: #fdf2f2;
+      border-left: 4px solid var(--rust);
+      padding: 16px 20px;
+      border-radius: 0 4px 4px 0;
+      font-size: .82rem;
+      color: var(--gray-dark);
+      line-height: 1.7;
+      text-align: justify;
+      margin: 16px 0;
+      border: 1px solid rgba(192, 57, 43, 0.1);
+      border-left: 4px solid var(--rust);
+    }
+
+    .callout.amber {
+      background: #c6cbcf;
+      border-color: rgba(0, 0, 0, 0.05);
+      border-left-color: #999;
+    }
+
+    .callout strong {
+      color: var(--rust);
+    }
+
+    .callout.amber strong {
+      color: #333;
+    }
+
+    .callout ul {
+      margin-top: 10px;
+      padding-left: 18px;
+      list-style-type: disc;
+    }
+
+    .callout li {
+      margin-bottom: 5px;
+    }
+
+    /* STATS ROW */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rust);
+      padding: 14px 12px;
+      text-align: center;
+      border-radius: 3px;
+    }
+
+    .stat-card .num {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--rust);
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .stat-card .num.gray {
+      color: #888;
+    }
+
+    .stat-card .lbl {
+      font-size: .6rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--gray);
+    }
+
+    /* CLASS CARDS — same height row, fixed image strip, white text block, footer aligned */
+    .class-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+      align-items: stretch;
+    }
+
+    .class-card {
+      position: relative;
+      overflow: hidden;
+      padding: 0;
+      border-radius: 3px;
+      border: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 320px;
+      background: #fff;
+    }
+
+    .class-card-thumb {
+      flex: 0 0 148px;
+      width: 100%;
+      background-color: #f3f4f6;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      filter: contrast(1.06) saturate(1.06);
+    }
+
+    .class-card.a {
+      border-top: 3px solid #16a34a;
+    }
+
+    .class-card.a .class-card-thumb {
+      background-image: url('https://m.media-amazon.com/images/I/51HW-1IlqaL._AC_UF1000,1000_QL80_.jpg');
+    }
+
+    .class-card.b {
+      border-top: 3px solid #d97706;
+    }
+
+    .class-card.b .class-card-thumb {
+      background-image: url('https://www.securos.com/-/media/assets/securos/suture/sutures_securos_picture06.jpg?h=1769&amp;iar=0&amp;w=2000&amp;hash=5B4AFBFACBD230B94E23C462C3426409');
+    }
+
+    .class-card.c {
+      border-top: 3px solid #ea580c;
+    }
+
+    .class-card.c .class-card-thumb {
+      background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPB9OY1TlKzeiSLxG5XlK_QTQf7UNW1pRoeA&amp;s');
+    }
+
+    .class-card.d {
+      border-top: 3px solid #dc2626;
+    }
+
+    .class-card.d .class-card-thumb {
+      background-image: url('https://cdn.pharmiweb.com/media/20430/bone-graft-substitutes.jpg');
+    }
+
+    .class-card-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 14px 14px 16px;
+      background: #fff;
+      border-top: 1px solid rgba(0, 0, 0, 0.06);
+      min-height: 0;
+    }
+
+    .class-card-main {
+      flex: 1 1 auto;
+    }
+
+    .class-badge {
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .class-card.a .class-badge {
+      color: #16a34a;
+    }
+
+    .class-card.b .class-badge {
+      color: #d97706;
+    }
+
+    .class-card.c .class-badge {
+      color: #ea580c;
+    }
+
+    .class-card.d .class-badge {
+      color: #dc2626;
+    }
+
+    .class-card h4 {
+      font-size: .8rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #111827;
+    }
+
+    .class-card p {
+      font-size: .74rem;
+      font-weight: 500;
+      color: #374151;
+      line-height: 1.55;
+    }
+
+    /* QA GRID */
+    .qa-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .qa-item {
+      background: #fff;
+      border: 1px solid #eee;
+      border-left: 4px solid #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+
+    .qa-item.rust {
+      border-left-color: var(--rust);
+    }
+
+    .qa-item.amber {
+      border-left-color: #f59e0b;
+    }
+
+    .qa-question {
+      padding: 12px 16px;
+      background: #fafafa;
+      font-size: .82rem;
+      font-weight: 700;
+      color: #333;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qa-answer {
+      padding: 16px;
+      font-size: .8rem;
+      line-height: 1.7;
+      color: #555;
+      white-space: pre-line;
+    }
+
+    /* TIER GRID */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .tier-card {
+      background: var(--card-bg);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .tier-head {
+      padding: 12px 16px;
+      font-weight: 700;
+      font-size: .88rem;
+      color: #fff;
+    }
+
+    .tier-head.t1 {
+      background: #555;
+    }
+
+    .tier-head.t2 {
+      background: var(--rust);
+    }
+
+    .tier-body {
+      padding: 10px 14px;
+    }
+
+    .tier-body ul {
+      list-style: none;
+    }
+
+    .tier-body ul li {
+      font-size: .78rem;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--rule);
+      color: var(--gray);
+      display: flex;
+      gap: 7px;
+    }
+
+    .tier-body ul li:last-child {
+      border-bottom: none;
+    }
+
+    .tier-body ul li::before {
+      content: '→';
+      color: var(--rust);
+      flex-shrink: 0;
+    }
+
+    /* COMPETITOR TABLE */
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: .84rem;
+    }
+
+    .comp-table thead tr {
+      background: #444;
+      color: #fff;
+    }
+
+    .comp-table thead th {
+      padding: 10px 14px;
+      text-align: left;
+      font-size: .68rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .comp-table tbody tr {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .comp-table tbody tr:nth-child(even) {
+      background: #f8f8f8;
+    }
+
+    .comp-table tbody td {
+      padding: 10px 14px;
+      vertical-align: middle;
+      color: var(--gray);
+    }
+
+    .comp-table tbody td:first-child {
+      font-weight: 700;
+      color: var(--gray-dark);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: .62rem;
+      padding: 2px 7px;
+      border-radius: 2px;
+      margin: 2px 2px 2px 0;
+      background: var(--rust-light);
+      color: var(--rust);
+      border: 1px solid var(--rust-mid);
+    }
+
+    /* CHARTS */
+    .chart-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .chart-box {
+      background: var(--card-bg);
+      border: 0.1px solid black;
+      padding: 16px;
+      border-radius: 3px;
+    }
+
+    .chart-box.full {
+      grid-column: 1 / -1;
+      border: 0.1px solid black;
+    }
+
+    .chart-title {
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--gray-dark);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--gray-dark);
+    }
+
+    /* Bar chart */
+    .bar-legend {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bar-legend-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: .68rem;
+      color: var(--gray);
+    }
+
+    .bar-legend-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+    }
+
+    .bar-chart {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bar-year {
+      font-size: .68rem;
+      color: var(--gray);
+      width: 30px;
+      text-align: right;
+      flex-shrink: 0;
+      font-weight: 600;
+    }
+
+    .bar-tracks {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .bar-track {
+      background: #f0f0f0;
+      border-radius: 2px;
+      height: 13px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      padding-left: 6px;
+    }
+
+    .bar-val {
+      font-size: .6rem;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .bar-fill.trad {
+      background: #888;
+    }
+
+    .bar-fill.bio {
+      background: #bbb;
+    }
+
+    .bar-fill.robot {
+      background: var(--rust);
+    }
+
+    /* Donut */
+    .donut-wrap {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 8px 0;
+    }
+
+    .donut {
+      width: 110px;
+      height: 110px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: conic-gradient(#888 0% 54%, #bbb 54% 92%, var(--rust) 92% 100%);
+      position: relative;
+    }
+
+    .donut::after {
+      content: '';
+      position: absolute;
+      inset: 22px;
+      background: var(--card-bg);
+      border-radius: 50%;
+    }
+
+    .donut-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .donut-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: .78rem;
+      color: var(--gray);
+    }
+
+    .donut-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .donut-item strong {
+      color: var(--gray-dark);
+      display: block;
+    }
+
+    /* Line chart */
+    .line-chart-wrap {
+      overflow-x: auto;
+    }
+
+    .line-chart-svg {
+      min-width: 300px;
+      width: 100%;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #f2f2f2;
+      border-top: 3px solid var(--rust);
+      padding: 20px 40px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--rust);
+    }
+
+    .footer-tagline {
+      font-size: .78rem;
+      color: var(--gray);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 12px auto 0;
+      padding-top: 12px;
+      border-top: 1px solid #ddd;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: .62rem;
+      color: #aaa;
+      letter-spacing: .06em;
+    }
+
+    /* CALLOUT GRID */
+    .callout-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .header-badge {
+        display: none;
+      }
+
+      .overview-grid,
+      .class-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .class-card {
+        min-height: 300px;
+      }
+
+      .class-card-thumb {
+        flex-basis: 128px;
+      }
+
+      .qa-grid,
+      .tier-grid,
+      .chart-section,
+      .callout-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-inner,
+      .page,
+      .header-inner,
+      footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section {
+      animation: fadeUp .4s ease both;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="https://portals.morulaa.com/wp-content/uploads/2021/09/Morulaa-Logo-1t.png" alt="Morulaa">
+      </div>
+      <div class="nav-divider"></div>
+      <div class="header-label">Morulaa Market Intelligence · Whitepaper 2026</div>
+
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#regulatory">Regulatory</a>
+        <a href="#market">Market</a>
+        <a href="#competitive">Competitive</a>
+        <a href="#data">Data &amp; Charts</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->   
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1 class="header-title">India <span>Orthopedics</span> Market Report</h1>
+        <div class="header-divider"></div>
+        <p class="header-subtitle">A comprehensive analysis of India's orthopedic device landscape — from regulatory
+          pathways and competitive dynamics to pricing strategy and frontier opportunities.</p>
+        <div class="header-meta">
+          <div class="meta-item">
+            <div class="meta-value">$3.5–4B</div>
+            <div class="meta-label">India Ortho Market 2026</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-value">18%</div>
+            <div class="meta-label">Share of Medical Devices</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-value">30,000+</div>
+            <div class="meta-label">Orthopedic Surgeons</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-value">~$66.8B</div>
+            <div class="meta-label">Global Market 2025 Est.</div>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="header-badge">
+        <div class="badge-num">$3.5–4B</div>
+        <div class="badge-lbl">India Market Size</div>
+        <div class="badge-sep"></div>
+        <div class="badge-num" style="font-size:1.4rem;">~$66.8B</div>
+        <div class="badge-lbl">Global Market 2025</div>
+      </div> -->
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <div class="page">
+
+    <!-- SECTION 1: OVERVIEW -->
+    <section class="section" id="overview">
+      <div class="section-label">Overview</div>
+      <h2 class="section-title">The Evolution of Orthopedic Care</h2>
+      <div class="overview-grid">
+        <div class="overview-card rust">
+          <h3>🦴 Old Diseases</h3>
+          <p>Historically, orthopedic care was reactive — relying on external management and natural recovery. Ancient
+            civilizations treated compound fractures through rudimentary splinting with wood, reeds, and linen wraps,
+            with almost no internal fixation. Recovery often meant malunion, osteomyelitis, or permanent deformity.</p>
+        </div>
+        <div class="overview-card gray2">
+          <h3>⚕️ New Treatments</h3>
+          <p>Modern orthopedics has evolved from mechanical "patching" to advanced biotechnology. High-precision
+            internal fixation, 3D-printed custom implants, bone morphogenetic proteins (BMPs), stem cell therapy, and
+            bio-absorbable scaffolds now enable unprecedented healing speed and functional success.</p>
+        </div>
+        <div class="overview-card rust">
+          <h3>🚀 Frontier Markets</h3>
+          <p>The frontier shifts from mechanical repair to biological regeneration and digital precision. 3D-bioprinting
+            of patient-specific scaffolds, robotic-assisted surgery, and smart implants with embedded sensors are
+            revolutionizing the field — enabling data-driven recovery and sub-millimeter surgical accuracy.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Morulaa Insight:</strong> India is a rare example where both population growth and improving living
+        standards are converging. The demand for high-quality healthcare clearly exists — the question is who will
+        supply it. With a strong pedigree and global contact network, Morulaa introduces you to a market that demands
+        supply like no other.
+      </div>
+    </section>
+
+    <!-- SECTION 2: REGULATORY -->
+    <section class="section" id="regulatory">
+      <div class="section-label">Regulatory Pathway</div>
+      <h2 class="section-title">The Regulatory Process — CDSCO Classification</h2>
+      <p style="font-size:.84rem;color:var(--gray);margin-bottom:16px;max-width:1100px;text-align:justify;">Under
+        India's Medical Device Rules (2017), all orthopedic devices are classified by CDSCO into four risk-based categories.
+        Understanding your classification is the critical first step to market entry.</p>
+      <div class="class-grid">
+        <div class="class-card a">
+          <div class="class-card-thumb" aria-hidden="true"></div>
+          <div class="class-card-body">
+            <div class="class-card-main">
+              <div class="class-badge">Class A</div>
+              <h4>Non-Invasive Devices</h4>
+              <p>Braces, splints. Lowest regulatory burden. Minimal documentation required.</p>
+            </div>
+          </div>
+        </div>
+        <div class="class-card b">
+          <div class="class-card-thumb" aria-hidden="true"></div>
+          <div class="class-card-body">
+            <div class="class-card-main">
+              <div class="class-badge">Class B</div>
+              <h4>Short-Term Invasive</h4>
+              <p>Limited-duration implants. Requires a basic Quality Management System (QMS).</p>
+            </div>
+          </div>
+        </div>
+        <div class="class-card c">
+          <div class="class-card-thumb" aria-hidden="true"></div>
+          <div class="class-card-body">
+            <div class="class-card-main">
+              <div class="class-badge">Class C</div>
+              <h4>Long-Term Non-Active Implants</h4>
+              <p>Hip, knee, spinal implants. Most common surgical class. Clinical data mandatory.</p>
+            </div>
+          </div>
+        </div>
+        <div class="class-card d">
+          <div class="class-card-thumb" aria-hidden="true"></div>
+          <div class="class-card-body">
+            <div class="class-card-main">
+              <div class="class-badge">Class D</div>
+              <h4>Active Implantable Devices</h4>
+              <p>Highest scrutiny. Mandatory clinical investigations &amp; 3rd-party conformity assessment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-grid">
+        <div class="callout">
+          <strong>⏱ Average Registration Timelines:</strong> Registration typically takes 1–3 months for Class A/B and 6–12 months for Class C/D devices. Plan your market-entry timeline accordingly to avoid costly delays.
+        </div>
+        <div class="callout amber">
+          <strong>📋 BIS Certification Requirements:</strong> CDSCO often requires BIS test reports or a BIS license as part of the technical dossier for Class B, C, and D registrations. Engaging a BIS-accredited lab early in the process is strongly advised.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MARKET -->
+    <section class="section" id="market">
+      <div class="section-label">Market, Workforce &amp; Demographics</div>
+      <h2 class="section-title">Market Segmentation, Patient Demographics &amp; Surgeon Landscape</h2>
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="num">$3.5–4B</div>
+          <div class="lbl">India Ortho Market 2026</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">18%</div>
+          <div class="lbl">Share of $20B Med-Device Market</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">150M+</div>
+          <div class="lbl">Senior Citizens (Key Driver)</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">39%</div>
+          <div class="lbl">Out-of-Pocket Healthcare Spend</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">30,000</div>
+          <div class="lbl">Total Ortho Surgeons</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">4,000</div>
+          <div class="lbl">New Specialists / Year</div>
+        </div>
+      </div>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div class="tier-head t1">🏙 Tier 1 Metros — The Quality Benchmark</div>
+          <div class="tier-body">
+            <ul>
+              <li>Mature and saturated: Mumbai, Delhi, Bangalore, Chennai</li>
+              <li>Acts as a "Showcase" for high-end technology (Robotics, AI, 3D printing)</li>
+              <li>Driven by premium private hospitals and high-spending medical tourists</li>
+              <li>Strategy: Focus on differentiation — "The only robotic-assisted center in the region"</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tier-card">
+          <div class="tier-head t2">🌆 Tier 2 &amp; 3 — The Growth Engine</div>
+          <div class="tier-body">
+            <ul>
+              <li>Apollo, Fortis, Max expanding into Jaipur, Lucknow, Chandigarh, Nagpur</li>
+              <li>600+ investment opportunities worth ~$32B focused on non-metro infrastructure</li>
+              <li>World-class orthopedic care at 30–50% lower costs vs. metros</li>
+              <li>Strategy: Market devices as "Metro-level technology now available locally"</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-grid">
+        <div class="callout">
+          <strong>💳 Self-Pay vs. Insurance Split:</strong>
+          <ul>
+            <li>~39% of healthcare spending is out-of-pocket; implants are treated as a "life investment."</li>
+            <li>Insurance coverage is expanding to ~45% of households, but high medical inflation (14%) persists.</li>
+            <li>Success requires a dual-pricing strategy: high-volume "standard" models and high-margin "premium" models.</li>
+          </ul>
+        </div>
+        <div class="callout amber">
+          <strong>🏥 Government Schemes — Ayushman Bharat (PM-JAY):</strong>
+          <ul>
+            <li>Coverage: ₹5 Lakh ($6,000) per family/year for Joint Replacements and Trauma.</li>
+            <li>Fixed bundled packages cover implant + surgery + hospital stay under strict NPPA caps.</li>
+            <li><strong>Segmentation:</strong> High-end devices for private sector; standard devices for government tenders.</li>
+          </ul>
+        </div>
+        <div class="callout">
+          <strong>🏨 Hospital Infrastructure &amp; Workforce Growth:</strong>
+          <ul>
+            <li>30,000 orthopedic surgeons nationally, with 4,000 new specialists added annually.</li>
+            <li>Rapid expansion of boutique ortho clinics (20–50 beds) focused on robotic surgery.</li>
+            <li>CoEs reaching break-even in 12–18 months as training pivots toward MIS and digital navigation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: COMPETITIVE + PRICING -->
+    <section class="section" id="competitive">
+      <div class="section-label">Competitive Intelligence &amp; Pricing</div>
+      <h2 class="section-title">Competitive Landscape, Market Gaps &amp; Pricing Strategy</h2>
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Segment</th>
+            <th>Key Players</th>
+            <th>Focus Areas</th>
+            <th>Tier Target</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>MNCs</td>
+            <td>Stryker, DePuy, Zimmer Biomet</td>
+            <td><span class="tag">Robotics</span><span class="tag">Premium Materials</span><span
+                class="tag">R&amp;D-Heavy</span></td>
+            <td>Tier 1 Metros</td>
+          </tr>
+          <tr>
+            <td>Domestic Leaders</td>
+            <td>Meril, GPC Medical, XLO, Inor</td>
+            <td><span class="tag">High Volume</span><span class="tag">PM-JAY Compliance</span><span class="tag">Make in
+                India</span></td>
+            <td>Tier 2 Growth</td>
+          </tr>
+          <tr>
+            <td>Startups</td>
+            <td>OSSO, Shukra Robotics, See All AI</td>
+            <td><span class="tag">AI-Navigation</span><span class="tag">Affordable Robotics</span><span
+                class="tag">Regenerative Med</span></td>
+            <td>Emerging</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="callout-grid">
+        <div class="callout">
+          <strong>The Opportunity Gap:</strong> Only ~10% of India's 700+ District Hospitals have access to advanced
+          navigation or robotic systems. Robotics, Sports Medicine, and Spine Biologics remain niche with low
+          competition in Tier 2 cities. First-mover advantage is significant.
+        </div>
+        <div class="callout">
+          <strong>Pricing Strategy:</strong> In India, "Value-for-Money" means High-End Performance at a Mid-Tier Price.
+          NPPA ceiling prices for knee implants are extended until <strong>Nov 15, 2026</strong>. Revenue growth must
+          come from volume, premium accessories, and services — not price escalation.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DATA & CHARTS -->
+    <section class="section" id="data">
+      <div class="section-label">Data &amp; Analytics</div>
+      <h2 class="section-title">Market Data &amp; Trend Charts</h2>
+      <div class="chart-section">
+
+        <!-- Bar Chart -->
+        <div class="chart-box">
+          <div class="chart-title">Treatment Paradigm Shift — Market Share % by Technology (2011–2025)</div>
+          <div class="bar-legend">
+            <div class="bar-legend-item">
+              <div class="bar-legend-dot" style="background:#888;"></div>Traditional Hardware
+            </div>
+            <div class="bar-legend-item">
+              <div class="bar-legend-dot" style="background:#bbb;"></div>Orthobiologics
+            </div>
+            <div class="bar-legend-item">
+              <div class="bar-legend-dot" style="background:var(--rust);"></div>Robotics &amp; Navigation
+            </div>
+          </div>
+          <div class="bar-chart">
+            <div class="bar-row"><span class="bar-year">2011</span>
+              <div class="bar-tracks">
+                <div class="bar-track">
+                  <div class="bar-fill trad" style="width:56%"><span class="bar-val">14</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bio" style="width:40%"><span class="bar-val">10</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill robot" style="width:32%"><span class="bar-val">8</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bar-row"><span class="bar-year">2015</span>
+              <div class="bar-tracks">
+                <div class="bar-track">
+                  <div class="bar-fill trad" style="width:64%"><span class="bar-val">16</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bio" style="width:72%"><span class="bar-val">18</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill robot" style="width:60%"><span class="bar-val">15</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bar-row"><span class="bar-year">2019</span>
+              <div class="bar-tracks">
+                <div class="bar-track">
+                  <div class="bar-fill trad" style="width:48%"><span class="bar-val">12</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bio" style="width:84%"><span class="bar-val">28</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill robot" style="width:88%"><span class="bar-val">29</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bar-row"><span class="bar-year">2023</span>
+              <div class="bar-tracks">
+                <div class="bar-track">
+                  <div class="bar-fill trad" style="width:32%"><span class="bar-val">8</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bio" style="width:92%"><span class="bar-val">35</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill robot" style="width:100%"><span class="bar-val">45</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bar-row"><span class="bar-year">2025</span>
+              <div class="bar-tracks">
+                <div class="bar-track">
+                  <div class="bar-fill trad" style="width:28%"><span class="bar-val">7</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bio" style="width:96%"><span class="bar-val">39</span></div>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill robot" style="width:100%"><span class="bar-val">52</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Donut Chart -->
+        <div class="chart-box">
+          <div class="chart-title">India Orthopedic Market Segmentation (2026)</div>
+          <div class="donut-wrap">
+            <div class="donut"></div>
+            <div class="donut-legend">
+              <div class="donut-item">
+                <div class="donut-dot" style="background:#888;"></div>
+                <div><strong>Mechanical (Traditional)</strong>Standard implants, plates, screws — <b>54%</b></div>
+              </div>
+              <div class="donut-item">
+                <div class="donut-dot" style="background:#bbb;"></div>
+                <div><strong>Regenerative (High Value)</strong>Orthobiologics, bone grafts, cell-based — <b>38%</b>
+                </div>
+              </div>
+              <div class="donut-item">
+                <div class="donut-dot" style="background:var(--rust);"></div>
+                <div><strong style="color:var(--rust);">Digital &amp; Robotic</strong>AI-planning, surgical robots,
+                  navigation — <b>8%</b></div>
+              </div>
+            </div>
+          </div>
+          <p
+            style="font-size:.73rem;color:var(--gray);margin-top:14px;line-height:1.55;border-top:1px solid var(--rule);padding-top:10px;">
+            Despite being only 8% of the market, the Digital &amp; Robotic segment is the fastest growing — significant
+            first-mover advantage is still available post-2026.</p>
+        </div>
+
+        <!-- Line Chart (full width) -->
+        <div class="chart-box full">
+          <div class="chart-title">Global Orthopedic Device Market Revenue (2011–2025) — US$ Billion</div>
+          <div class="line-chart-wrap">
+            <svg class="line-chart-svg" viewBox="0 0 860 180" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#c0392b" stop-opacity=".18" />
+                  <stop offset="100%" stop-color="#c0392b" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <line x1="60" y1="20" x2="840" y2="20" stroke="#eee" stroke-width="1" />
+              <line x1="60" y1="55" x2="840" y2="55" stroke="#eee" stroke-width="1" />
+              <line x1="60" y1="90" x2="840" y2="90" stroke="#eee" stroke-width="1" />
+              <line x1="60" y1="125" x2="840" y2="125" stroke="#eee" stroke-width="1" />
+              <line x1="60" y1="155" x2="840" y2="155" stroke="#eee" stroke-width="1" />
+              <text x="52" y="24" text-anchor="end" font-size="8" fill="#bbb" font-family="Arial">70B</text>
+              <text x="52" y="59" text-anchor="end" font-size="8" fill="#bbb" font-family="Arial">62B</text>
+              <text x="52" y="94" text-anchor="end" font-size="8" fill="#bbb" font-family="Arial">54B</text>
+              <text x="52" y="129" text-anchor="end" font-size="8" fill="#bbb" font-family="Arial">47B</text>
+              <text x="52" y="159" text-anchor="end" font-size="8" fill="#bbb" font-family="Arial">43B</text>
+              <path
+                d="M68,149 L120,143 L172,136 L224,129 L276,121 L328,113 L380,105 L432,96 L484,88 L536,122 L588,93 L640,80 L692,66 L745,52 L840,20 L840,155 L68,155 Z"
+                fill="url(#lg)" />
+              <path
+                d="M68,149 L120,143 L172,136 L224,129 L276,121 L328,113 L380,105 L432,96 L484,88 L536,122 L588,93 L640,80 L692,66 L745,52 L840,20"
+                fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="536" y1="20" x2="536" y2="155" stroke="#c0392b" stroke-width="1" stroke-dasharray="4,3"
+                opacity=".5" />
+              <text x="540" y="32" font-size="7.5" fill="#c0392b" font-family="Arial">COVID-19 Drop</text>
+              <circle cx="68" cy="149" r="3" fill="#c0392b" />
+              <circle cx="484" cy="88" r="3.5" fill="#555" />
+              <circle cx="536" cy="122" r="3.5" fill="#c0392b" />
+              <circle cx="840" cy="20" r="3.5" fill="#c0392b" />
+              <text x="68" y="143" text-anchor="middle" font-size="7.5" fill="#888" font-family="Arial">$43.1B</text>
+              <text x="484" y="82" text-anchor="middle" font-size="7.5" fill="#555" font-family="Arial">$54.5B</text>
+              <text x="840" y="14" text-anchor="middle" font-size="7.5" fill="#c0392b" font-family="Arial">$66.8B</text>
+              <text x="68" y="170" text-anchor="middle" font-size="8" fill="#bbb" font-family="Arial">2011</text>
+              <text x="224" y="170" text-anchor="middle" font-size="8" fill="#bbb" font-family="Arial">2014</text>
+              <text x="380" y="170" text-anchor="middle" font-size="8" fill="#bbb" font-family="Arial">2017</text>
+              <text x="536" y="170" text-anchor="middle" font-size="8" fill="#c0392b" font-family="Arial">2020</text>
+              <text x="692" y="170" text-anchor="middle" font-size="8" fill="#bbb" font-family="Arial">2024</text>
+              <text x="840" y="170" text-anchor="middle" font-size="8" fill="#c0392b" font-family="Arial">2025</text>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /page -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Morulaa</div>
+        <div class="footer-tagline">India Market Entry &amp; Medical Device Consulting</div>
+      </div>
+      <div style="font-size:.78rem;color:var(--gray);text-align:right;">
+        <div>India Market Size: <strong style="color:var(--rust);">$3.5–4B</strong> &nbsp;|&nbsp; Global Market: <strong
+            style="color:var(--rust);">~$66.8B</strong></div>
+        <div style="margin-top:4px;">NPPA Caps: <strong style="color:var(--rust);">Nov 15, 2026</strong> &nbsp;|&nbsp;
+          Ortho Surgeons: <strong style="color:var(--rust);">30,000+</strong></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Morulaa · India Orthopedics Whitepaper</span>
+      <span>Data sourced from CDSCO, NPPA, Industry Reports &amp; Morulaa Research</span>
+    </div>
+  </footer>
+
+</body>
+
+</html>
